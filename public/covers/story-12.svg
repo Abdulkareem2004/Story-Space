@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dbe8ed"/><stop offset="1" stop-color="#f0e1d4"/></linearGradient></defs>
+<rect width="600" height="420" rx="28" fill="url(#bg)"/><circle cx="90" cy="75" r="42" fill="#ffffff" opacity=".24"/><circle cx="520" cy="345" r="78" fill="#ffffff" opacity=".18"/><path d="M0 275 Q120 180 240 280 T480 260 T600 275V500H0Z" fill="#4f7b8b" opacity=".65"/><path d="M0 340 Q150 260 300 345 T600 330V500H0Z" fill="#4f7b8b" opacity=".85"/><circle cx="435" cy="135" r="62" fill="#f4c77d"/>
+<text x="38" y="380" font-family="Georgia,serif" font-size="22" fill="#4f7b8b" opacity=".7">STORYSPACE  ·  12</text></svg>
